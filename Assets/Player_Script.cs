@@ -27,7 +27,6 @@ public class Player_Script : MonoBehaviour
         float xPosition = transform.position.x;
         float yTravelSpeed = 6;
         float xTravelSpeed = 6;
-        float threeLives = 3;
 
 
         // Allows the player to move up
@@ -72,19 +71,8 @@ public class Player_Script : MonoBehaviour
 
     }
 
+   
 
-
-    //private void OnCollisionEnter2D(Collision2D other)
-    //{
-    //    //This checks to see if the thing you bumped into had the Hazard tag
-    //    //If it does...
-    //    if (other.gameObject.CompareTag("Ob1"))
-    //    {
-           
-    //    }
-
-
-    //}
 }
 
 
