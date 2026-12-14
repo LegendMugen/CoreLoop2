@@ -7,6 +7,8 @@ public class circleScript : MonoBehaviour
 {
 
     public GameObject circleObject;
+
+    public GameObject winUI;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     float speed = 5;
     public Vector2 startPos;
@@ -31,11 +33,7 @@ public class circleScript : MonoBehaviour
     void Update()
     {
         
-        for (int i = 0; i < 10; i++)
-        {
-            Instantiate()
-        }
-
+        
     }
 
     // Update is called once per frame
@@ -67,7 +65,16 @@ public class circleScript : MonoBehaviour
             Destroy(gameObject);
         }
 
+        if (collision.gameObject.tag == "Hero")
+        {
+            Time.timeScale = 0;
+            winUI.SetActive(true);
+        }
+
     }
+
+   
+
 
 
 
