@@ -19,7 +19,7 @@ public class FlagScript : MonoBehaviour
     private void OnTriggerEnter2D(Collider2D other)
     {
         //If a player hits me and they haven't already won. . .
-        PlayerScript ps = other.gameObject.GetComponent<PlayerScript>();
+        Player_Script ps = other.gameObject.GetComponent<Player_Script>();
         if (ps != null && !Victory)
         {
             //Then I play my 'Spin' animation
