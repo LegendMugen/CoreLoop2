@@ -65,13 +65,12 @@ public class Player_Script : MonoBehaviour
 
         }
 
-
-
+       
 
 
     }
 
-   
+    
 
 }
 
